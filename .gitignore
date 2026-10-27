@@ -1,0 +1,12 @@
+.env
+*.key
+*.pem
+id_*
+.venv/
+node_modules/
+__pycache__/
+*.log
+*.db
+*.sqlite
+Thumbs.db
+.DS_Store

@@ -1,6 +1,6 @@
 # Claude Runner
 
-El juego del dinosaurio sin conexión de Chrome, pero con Claude como personaje.
+Un corredor infinito inspirado en el juego sin conexión de Chrome, con Claude como personaje.
 
 Un solo archivo, sin dependencias: abre `index.html` en cualquier navegador y juega.
 Funciona sin internet (la fuente IBM Plex Mono se carga de Google Fonts si hay red; sin red usa la fuente monoespaciada del sistema).
@@ -20,3 +20,15 @@ Funciona sin internet (la fuente IBM Plex Mono se carga de Google Fonts si hay r
 - La velocidad sube con la distancia, modo noche cada 400 puntos, pitido cada 100.
 - Récord guardado en el navegador (localStorage).
 - Tema claro y oscuro según el sistema.
+
+## Aviso
+
+Proyecto de fans, sin fines comerciales. No está afiliado, patrocinado ni respaldado por
+Anthropic ni por Google. "Claude" es una marca de Anthropic, y "Chrome" y "Google" son
+marcas de Google LLC. Se usan solo para describir el homenaje. Los gráficos y sonidos están
+dibujados y generados por código en este mismo archivo; no se copió ningún recurso de Chrome.
+
+## Licencia
+
+El código se publica bajo licencia [MIT](LICENSE). La licencia no da ningún derecho sobre
+las marcas mencionadas.

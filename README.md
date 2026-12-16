@@ -5,6 +5,12 @@ Un corredor infinito inspirado en el juego sin conexión de Chrome, con Claude c
 Un solo archivo, sin dependencias: abre `index.html` en cualquier navegador y juega.
 Funciona sin internet (la fuente IBM Plex Mono se carga de Google Fonts si hay red; sin red usa la fuente monoespaciada del sistema).
 
+## ¿Quién puede usarlo?
+
+Cualquiera. Solo necesitas un navegador (Chrome, Edge, Firefox o Safari), en computadora o
+en celular. No hay que instalar nada. Lo único que sale a internet es la descarga de la
+fuente desde Google Fonts, y solo si hay conexión. **Nivel: básico.**
+
 ## Controles
 
 | Acción | Teclado | Celular |
